@@ -111,7 +111,7 @@ const portfolio = {
       period: 'Current',
       institution: 'Adventist University of Central Africa (AUCA)',
       qualification: 'Software Engineering / Information Technology',
-      detail: 'Expected graduation: November 2026'
+      detail: 'Expected graduation: November 2027'
     },
 
     {
