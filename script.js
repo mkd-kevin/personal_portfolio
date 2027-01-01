@@ -31,17 +31,17 @@ const portfolio = {
       'Database Development'
     ],
 
-    Tools: [
-      'Git',
-      'GitHub',
-      'Oracle Database',
-      'Tableau',
-      'Jupyter Notebook',
-      'Ollama',
-      'HTML',
-      'CSS',
-      'Maven'
-    ]
+   Tools: [
+  'Git',
+  'GitHub',
+  'Oracle Database',
+  'Tableau Public (Currently learning)',
+  'Jupyter Notebook',
+  'Ollama',
+  'HTML',
+  'CSS',
+  'Maven'
+]
   },
 
   projects: [
