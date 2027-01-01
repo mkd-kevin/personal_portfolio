@@ -31,11 +31,11 @@ const portfolio = {
       'Database Development'
     ],
 
-   Tools: [
+  Tools: [
   'Git',
   'GitHub',
   'Oracle Database',
-  'Tableau Public (Currently learning)',
+  'Tableau Public',
   'Jupyter Notebook',
   'Ollama',
   'HTML',
@@ -195,7 +195,12 @@ function renderSkills() {
         <h3>${escapeHtml(group)}</h3>
         <div class="skill-tags">
           ${skills.map((s) =>
-            `<span>${escapeHtml(s)}</span>`
+            s === 'Tableau Public'
+              ? `<span class="learning-skill">
+                   Tableau Public
+                   <small>Currently learning</small>
+                 </span>`
+              : `<span>${escapeHtml(s)}</span>`
           ).join('')}
         </div>
       </div>`
